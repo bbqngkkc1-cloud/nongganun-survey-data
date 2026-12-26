@@ -5,11 +5,15 @@
 
 - 저장소: https://github.com/bbqngkkc1-cloud/nongganun-survey-data
 - 데이터 파일(앱이 읽는 주소): https://bbqngkkc1-cloud.github.io/nongganun-survey-data/survey-data.json
-- 앱(농가넌 for 조사): https://script.google.com/macros/s/__APP_EXEC_ID__/exec  ← 배포 후 채움
+- 앱(농가넌 for 조사): https://script.google.com/macros/s/AKfycbyM05JrpS6kUQyvDffT0xqesPf5UXWz9s4g4vdUnM_8nF59IQ15dRQAp-0xqsJnmtW5/exec
+  (농가넌 앱의 「농약 안전정보 바로가기」에서도 열립니다)
 
 ---
 
 ## 1. 갱신 방법 (요약)
+
+- 갱신 주기: **매월 1·11·21일** (출하 데이터 갱신일에 새 `survey-data.json`을 이 저장소 `main`에 커밋)
+- 지금 데이터: 2024-01-01~2026-12-22 전일수 · 105,596,471건 (3년 합산) / 2025-12-23~2026-12-22 · 35,590,479건 (최근 1년)
 
 1. `survey-data.json` 을 새 데이터로 바꿔서 **같은 파일 이름 그대로** 이 저장소 `main` 브랜치에 커밋(또는 GitHub 웹에서 「Add file → Upload files」로 같은 이름 덮어쓰기)합니다.
 2. GitHub Pages 가 자동으로 다시 배포됩니다. 보통 **1~2분** 안에 끝나며, 그 뒤 앱을 새로고침하면 새 데이터가 보입니다.
